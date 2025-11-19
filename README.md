@@ -27,4 +27,4 @@ Passionné de nouvelles technologies et d'informatique. Breton 100% pur beurre.
 
 Si vous voulez en savoir plus n'hésitez pas à me contacter : 
    📲 06 35 55 94 84
-  📧 slignere@gmail.com
+  📧 slignereux@gmail.com
