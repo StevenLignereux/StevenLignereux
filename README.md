@@ -1,6 +1,6 @@
 # Steven Lignereux
 
-Développeur web freelance à Lorient. Je crée des outils métier sur mesure et je relie les logiciels que les TPE, indépendants et associations utilisent déjà : suivi de stock, centralisation des informations et réduction des doubles saisies.
+Développeur freelance à Lorient, j’aide les TPE à réduire la saisie manuelle avec des assistants IA et des outils métier sur mesure. Par exemple, je peux faire préparer une ligne Excel à partir d’une demande de devis reçue par e-mail, pour que votre équipe la vérifie avant de l’ajouter. Je travaille à distance, au forfait, en gardant vos outils quand c’est possible.
 
 ## Projet : Pop Placard
 
